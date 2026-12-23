@@ -2,7 +2,6 @@
 <h1 align="center">washedbucket</h1>
 
 <p align="center">Hello I am a rust dev building an ecosystem. 
----
 
 <h2 align="center">Stack</h2>
 
